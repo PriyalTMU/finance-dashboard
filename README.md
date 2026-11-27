@@ -2,6 +2,8 @@
 
 A personal finance dashboard built with **Python**, **Streamlit**, **pandas** and **Plotly**. Upload a bank statement CSV, sort transactions into categories, and see where your money goes, all in your browser.
 
+🚀 **Live demo:** https://priyal-finance-dashboard.streamlit.app
+
 ## Features
 
 - 📂 **Upload a CSV** bank statement
